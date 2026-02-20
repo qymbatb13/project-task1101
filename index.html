@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Conf 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      font-family: 'JetBrains Mono', monospace;
+      background: radial-gradient( #4c1d95, #0b0420 60%);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 40px;
+      font-weight: 600;
+    }
+
+    
+
+    h1 {
+      font-size: 38px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      color: #bdb7ff;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+
+    .form {
+      background: rgba(255,255,255,0.03);
+      border-radius: 18px;
+      padding: 30px 24px 34px;
+      backdrop-filter: blur(6px);
+    }
+
+    .upload {
+      border: 2px dashed rgba(255,255,255,0.2);
+      border-radius: 14px;
+      padding: 24px 10px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .upload:hover { border-color: #ff7a68; }
+
+    .upload small {
+      display: block;
+      margin-top: 6px;
+      color: #bdb7ff;
+      font-size: 12px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 18px 0 6px;
+      font-size: 13px;
+      color: #cfcaff;
+    }
+
+    input {
+      width: 100%;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #fff;
+      outline: none;
+      font-family: inherit;
+    }
+
+    input::placeholder { color: #9c96d4; }
+
+    .btn {
+      width: 100%;
+      margin-top: 26px;
+      background: #ff7a68;
+      border: none;
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #1b0c36;
+      transition: 0.25s;
+    }
+
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(255,122,104,0.3); }
+
+  </style>
+</head>
+<body>
+
+  <div class="bg-lines"></div>
+
+  <div class="circle1"></div>
+  <div class="circle2"></div>
+  
+
+  <div class="container">
+
+    <div class="logo">
+      <div class="logo-icon">✶</div>
+      Coding Conf
+    </div>
+
+    <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+    <p class="subtitle">Secure your spot at next year's biggest coding conference.</p>
+
+    <form class="form">
+
+      <label>Upload Avatar</label>
+      <div class="upload">Drag and drop or click to upload
+        <small>Upload your photo (JPG or PNG, max size: 500KB).</small>
+      </div>
+
+      <label>Full Name</label>
+      <input type="text" />
+
+      <label>Email Address</label>
+      <input type="email" placeholder="example@email.com" />
+
+      <label>GitHub Username</label>
+      <input type="text" placeholder="@yourusername" />
+
+      <button class="btn">Generate My Ticket</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
